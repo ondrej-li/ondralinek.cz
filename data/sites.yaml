@@ -45,6 +45,15 @@
     en: "The product site for StatsWorkout: features, privacy and support, in English and Czech, with the same dark, chart-driven look as the app."
     cs: "Produktový web StatsWorkout: funkce, soukromí a podpora v angličtině i češtině, se stejným tmavým vzhledem založeným na grafech jako aplikace."
 
+- domain: stitsch.ondralinek.cz
+  url: https://stitsch.ondralinek.cz/
+  name: Stitch (stitsch)
+  tech: [Static HTML, CSS]
+  accent: red
+  desc:
+    en: "The product site for Stitch (published as stitsch on the App Store): features, keyboard shortcuts, privacy and help in English and Czech."
+    cs: "Produktový web pro Stitch (v App Storu publikovaný jako stitsch): funkce, klávesové zkratky, soukromí a nápověda v češtině i angličtině."
+
 - domain: me.ondralinek.cz
   url: https://me.ondralinek.cz/
   name: Ondra Linek — CV
