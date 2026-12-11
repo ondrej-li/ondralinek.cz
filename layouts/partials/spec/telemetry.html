@@ -1,0 +1,10 @@
+<div class="spec-telemetry" role="region" aria-label="{{ i18n "spec_telemetry_label" }}">
+  <div class="spec-wrap spec-telemetry__inner">
+    <span class="spec-telemetry__item">
+      <span class="spec-dot" aria-hidden="true"></span>
+      <span>{{ i18n "spec_system" }}</span>
+    </span>
+    <span class="spec-telemetry__item">{{ i18n "spec_tz_build" }}</span>
+    <span class="spec-telemetry__item">{{ printf (i18n "spec_rev_sec") (site.Params.rev | default (now.Format "2006.01")) }}</span>
+  </div>
+</div>

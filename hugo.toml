@@ -9,11 +9,17 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   author = "Ondra Linek"
+  fullName = "Ondřej Línek"
   email = "me@ondralinek.cz"
   github = "https://github.com/ondrej-li"
   githubUser = "ondrej-li"
   cv = "https://me.ondralinek.cz/"
   source = "https://github.com/ondrej-li/ondralinek.cz"
+  rev = "2026.12"
+  established = "1994"
+  pgpFingerprint = "AC80 B594 7028 B7E2"
+  pgpUrl = "https://me.ondralinek.cz/"
+  statusEndpoint = ""
 
 [languages]
   [languages.en]

@@ -86,11 +86,30 @@ the result lands as a commit. No inbox, no service, no registration.
 
 - Copy is written in English and Czech together; never add a string to one
   language only. UI strings live in `i18n/{en,cs}.toml`, project copy inline in
-  the data files.
-- The dark, grid-based design is deliberate: keep the palette variables in
-  `assets/css/main.css`, don't introduce frameworks or webfonts.
-- The console (`assets/js/terminal.js`, `assets/js/zx.js`) must keep working in
-  both modes; `help`, `ls`, `cd`, `cat` and the ZX BASIC interpreter are part of
-  the site.
+  the data files (`data/sites.yaml` is the single structured manifest shared by
+  the Directory table and the inline command bar).
+- **Visual & UI System**: Follow the **Precision Engineering Spec Sheet** design
+  system defined in `assets/css/spec.css`: warm alabaster canvas (`#F4F5F3`),
+  `1px solid #C8CCC7` structural grid hairlines, charcoal ink (`#14171A`),
+  restrained cobalt accent (`#25548A`), and crisp grotesque + monospace
+  typography.
+  - Never introduce gradients, drop shadows, glassmorphism, neon colors, or
+    generic SaaS marketing layouts.
+  - Keep the page predominantly light-mode; reserve dark slate (`#16181A`)
+    strictly for the collapsible `.console-output` drawer of the inline command
+    bar.
+  - Maintain a serious, senior backend/security engineering tone with subtle,
+    understated dry wit in technical metadata.
+- **Engineering Constraints**:
+  - Zero external CSS/JS frameworks, CDNs, webfonts, or third-party
+    analytics/tracking scripts.
+  - All interactive enhancements (such as the inline `/` command bar in
+    `assets/js/console.js`, kept under 120 lines) must degrade gracefully when
+    JavaScript is disabled.
+  - Render dynamic text into the DOM using `textContent` rather than
+    `innerHTML`.
+- Reusable subdomain building blocks live in `assets/css/spec.css`,
+  `assets/js/console.js`, and `layouts/partials/spec/` (see
+  `SUBDOMAIN_TEMPLATE.md`).
 - Deployment details are in `deploy/DEPLOY.md`; don't hand-edit files under
   `/var/www` — they are replaced by `rsync --delete` on every deploy.

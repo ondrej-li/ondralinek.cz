@@ -1,0 +1,39 @@
+{{- $manifestJSON := "{}" -}}
+{{- with .manifest }}{{- $manifestJSON = . | jsonify -}}{{- end -}}
+<section class="spec-console" aria-label="{{ i18n "spec_cmd_label" }}" data-console="{{ $manifestJSON }}">
+  <div class="spec-cmdbar">
+    <form class="spec-cmdbar__form" data-cmd-form action="#projects" method="get">
+      <label class="spec-cmdbar__prompt" for="spec-cmd-input">
+        <span class="spec-cmdbar__sigil">[ &gt; ]</span> ondra@ondralinek.cz:~$
+      </label>
+      <input
+        id="spec-cmd-input"
+        class="spec-cmdbar__input"
+        type="text"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        aria-label="{{ i18n "spec_cmd_input_aria" }}"
+        placeholder="{{ i18n "spec_cmd_placeholder" }}"
+      >
+    </form>
+    <div class="spec-cmdbar__pills" role="group" aria-label="Quick commands">
+      <button type="button" class="spec-pill-btn" data-cmd-run="whoami">• whoami</button>
+      <button type="button" class="spec-pill-btn" data-cmd-run="pgp --fingerprint">• pgp --fingerprint</button>
+      <button type="button" class="spec-pill-btn" data-cmd-run="status --all">• status --all</button>
+      <button type="button" class="spec-pill-btn" data-cmd-run="cv --summary">• cv --summary</button>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="spec-cmdbar__noscript">{{ i18n "spec_cmd_noscript" }}</p>
+  </noscript>
+
+  <div class="console-output" id="spec-console-output" role="log" aria-live="polite" hidden>
+    <div class="console-output__bar">
+      <span>{{ i18n "spec_cmd_output_header" }}</span>
+      <button type="button" class="console-output__close" data-cmd-clear>{{ i18n "spec_cmd_close" }}</button>
+    </div>
+    <div class="console-output__log" data-cmd-log></div>
+  </div>
+</section>

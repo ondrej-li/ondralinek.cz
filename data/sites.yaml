@@ -1,64 +1,89 @@
-# Sites and services served from the VPS.
+# Single structured manifest of sites and services on ondralinek.cz.
+# Both the HTML Directory table and the inline command bar read from this file.
+#
+# status: active | operational | archival | available
+# action: site | dossier
 
-- domain: ai.ondralinek.cz
+- ref: "01"
+  slug: ai
+  domain: ai.ondralinek.cz
   url: https://ai.ondralinek.cz/
   name: AI — Ondra Linek
-  tech: [Hugo, Static]
-  accent: green
+  status: active
+  action: site
+  tech: [Hugo, LLM Systems, Static]
   desc:
-    en: "Field notes and essays on artificial intelligence, autonomous agents and the craft of working with machines — bilingual, with no cookies, trackers or third-party requests."
-    cs: "Poznámky z praxe a články o umělé inteligenci, autonomních agentech a práci s nimi — dvojjazyčně, bez cookies, trackerů a požadavků na cizí servery."
+    en: "Field notes, technical essays, and systems analysis on artificial intelligence and autonomous agents — bilingual, zero trackers."
+    cs: "Poznámky z praxe, technické eseje a analýza systémů kolem umělé inteligence a autonomních agentů — dvojjazyčně, bez sledování."
 
-- domain: kcna.ondralinek.cz
+- ref: "02"
+  slug: kcna
+  domain: kcna.ondralinek.cz
   url: https://kcna.ondralinek.cz/
   name: Novinky z KLDR
-  tech: [Hugo, Archive]
-  accent: red
+  status: archival
+  action: site
+  tech: [Hugo, Primary Sources, Archive]
   desc:
-    en: "An archive of 1,040 KCNA news items moved from Blogger to Hugo. Every original URL is preserved and images are mirrored locally, so the site depends on nobody."
-    cs: "Archiv 1 040 zpráv agentury KCNA převedený z Bloggeru do Huga. Původní adresy zůstaly, obrázky jsou zrcadlené lokálně — web na ničem cizím nezávisí."
+    en: "Long-term archive of 1,040 KCNA news items migrated to static Hugo with preserved URLs and locally mirrored media."
+    cs: "Dlouhodobý archiv 1 040 zpráv agentury KCNA převedený do statického Huga se zachovanými URL a lokálně zrcadlenými médii."
 
-- domain: go.ondralinek.cz
+- ref: "03"
+  slug: go
+  domain: go.ondralinek.cz
   url: https://go.ondralinek.cz/
-  name: Jazyk #Go(lang)
-  tech: [Hugo, Go]
-  accent: cyan
+  name: "Jazyk #Go(lang)"
+  status: archival
+  action: site
+  tech: [Go, Hugo, Archive]
   desc:
-    en: "A Czech blog about Go from its early years: language internals, tooling, testing and a serial written for root.cz. Kept online as an archive."
-    cs: "Český blog o Go z jeho raných let: vnitřnosti jazyka, nástroje, testování a seriál pro root.cz. Zůstává online jako archiv."
+    en: "Czech engineering archive on Go internals, tooling, testing, and the original root.cz series."
+    cs: "Český technický archiv o vnitřnostech jazyka Go, nástrojích, testování a původním seriálu pro root.cz."
 
-- domain: vdv.ondralinek.cz
+- ref: "04"
+  slug: vdv
+  domain: vdv.ondralinek.cz
   url: https://vdv.ondralinek.cz/
   name: VDV Live
-  tech: [Static HTML, CSS]
-  accent: blue
+  status: operational
+  action: site
+  tech: [Swift, MapKit, Static HTML]
   desc:
-    en: "The product site for VDV Live in Czech and English — what the app does, privacy, support and the App Store link."
-    cs: "Produktový web VDV Live v češtině a angličtině — co aplikace umí, soukromí, podpora a odkaz do App Storu."
+    en: "Product specification and live transit map site for VDV Live (Vysočina Region buses & trains on iOS/watchOS)."
+    cs: "Produktový web pro VDV Live — živá mapa autobusů a vlaků na Vysočině pro iOS a watchOS."
 
-- domain: stats-workout.ondralinek.cz
+- ref: "05"
+  slug: stats
+  domain: stats-workout.ondralinek.cz
   url: https://stats-workout.ondralinek.cz/
   name: StatsWorkout
-  tech: [Static HTML, CSS]
-  accent: sky
+  status: operational
+  action: site
+  tech: [Swift, HealthKit, Static HTML]
   desc:
-    en: "The product site for StatsWorkout: features, privacy and support, in English and Czech, with the same dark, chart-driven look as the app."
-    cs: "Produktový web StatsWorkout: funkce, soukromí a podpora v angličtině i češtině, se stejným tmavým vzhledem založeným na grafech jako aplikace."
+    en: "Product site for StatsWorkout — on-device Apple Health activity and workout analytics with zero telemetry."
+    cs: "Produktový web pro StatsWorkout — lokální analytika aktivity a tréninků z Apple Health bez telemetrie."
 
-- domain: stitsch.ondralinek.cz
+- ref: "06"
+  slug: stitch
+  domain: stitsch.ondralinek.cz
   url: https://stitsch.ondralinek.cz/
   name: Stitch (stitsch)
-  tech: [Static HTML, CSS]
-  accent: red
+  status: operational
+  action: site
+  tech: [Swift, SwiftUI, MIT]
   desc:
-    en: "The product site for Stitch (published as stitsch on the App Store): features, keyboard shortcuts, privacy and help in English and Czech."
-    cs: "Produktový web pro Stitch (v App Storu publikovaný jako stitsch): funkce, klávesové zkratky, soukromí a nápověda v češtině i angličtině."
+    en: "Product site and documentation for Stitch, an open-source macOS/iOS screenshot annotation utility."
+    cs: "Produktový web a dokumentace pro Stitch, open-source nástroj pro anotaci screenshotů na macOS a iOS."
 
-- domain: me.ondralinek.cz
+- ref: "07"
+  slug: cv
+  domain: me.ondralinek.cz
   url: https://me.ondralinek.cz/
-  name: Ondra Linek — CV
-  tech: [Static HTML]
-  accent: lime
+  name: CV & Consulting
+  status: available
+  action: dossier
+  tech: [Go, PostgreSQL, Security]
   desc:
-    en: "The long version: forward deployed engineering — product ownership, delivery and hands-on work — with experience, services and skills. Plain HTML, versioned in git and deployed by a systemd timer."
-    cs: "Delší verze: forward deployed engineering — produkt, nasazení i kódování — s praxí, službami a dovednostmi. Čisté HTML, verzované v gitu a nasazované systemd timerem."
+    en: "Engineering dossier: 30+ years of production systems, backend architecture, security engineering, and consulting engagements."
+    cs: "Inženýrské dossier: 30+ let produkčních systémů, backendová architektura, bezpečnostní inženýrství a konzultace."

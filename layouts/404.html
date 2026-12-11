@@ -1,12 +1,12 @@
 {{ define "main" }}
-<section class="section not-found">
-  <div class="wrap">
-    <p class="kicker mono">404 / not found</p>
-    <h1>{{ i18n "not_found_title" }}</h1>
-    <p class="section-lede">{{ i18n "not_found_text" }}</p>
-    <p class="cta-row">
-      <a class="btn btn-primary" href="{{ site.Home.RelPermalink }}">{{ i18n "not_found_cta" }}{{ partial "icon.html" "arrow" }}</a>
+<div class="spec-wrap spec-sheet">
+  <section class="spec-section spec-tick spec-404">
+    <p class="spec-404__code">ERR 404 // NOT FOUND</p>
+    <h1 class="spec-404__title">{{ i18n "not_found_title" }}</h1>
+    <p class="spec-404__text">{{ i18n "not_found_text" }}</p>
+    <p class="mono">
+      <a class="spec-action" href="{{ site.Home.RelPermalink }}">[ {{ upper (i18n "not_found_cta") }} ↗ ]</a>
     </p>
-  </div>
-</section>
+  </section>
+</div>
 {{ end }}

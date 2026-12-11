@@ -1,0 +1,90 @@
+<svg class="spec-topo__svg" viewBox="0 0 440 240" role="img" aria-label="{{ i18n "spec_topo_aria" }}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="spec-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 L7 4 L1 7" fill="none" stroke="#25548A" stroke-width="1.2" />
+    </marker>
+  </defs>
+
+  <!-- Subtle background drafting grid -->
+  <g stroke="#EAECE9" stroke-width="1">
+    <line x1="0" y1="40" x2="440" y2="40" />
+    <line x1="0" y1="80" x2="440" y2="80" />
+    <line x1="0" y1="120" x2="440" y2="120" />
+    <line x1="0" y1="160" x2="440" y2="160" />
+    <line x1="0" y1="200" x2="440" y2="200" />
+    <line x1="88" y1="0" x2="88" y2="240" />
+    <line x1="176" y1="0" x2="176" y2="240" />
+    <line x1="264" y1="0" x2="264" y2="240" />
+    <line x1="352" y1="0" x2="352" y2="240" />
+  </g>
+
+  <!-- Outer technical frame -->
+  <rect x="8" y="8" width="424" height="224" fill="none" stroke="#C8CCC7" stroke-width="1" />
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#25548A" stroke-width="1.2">
+    <!-- Edge -> API -->
+    <line x1="124" y1="120" x2="158" y2="120" marker-end="url(#spec-arrow)" />
+    <!-- API -> Storage -->
+    <path d="M276 102 L302 102 L302 68 L314 68" marker-end="url(#spec-arrow)" />
+    <!-- API -> Identity -->
+    <path d="M276 138 L302 138 L302 172 L314 172" marker-end="url(#spec-arrow)" />
+  </g>
+
+  <!-- Node 1: Network Edge -->
+  <g transform="translate(20, 82)">
+    <rect x="0" y="0" width="104" height="76" fill="#F4F5F3" stroke="#14171A" stroke-width="1" />
+    <rect x="0" y="0" width="104" height="18" fill="#EAECE9" stroke="#14171A" stroke-width="1" />
+    <text x="8" y="12.5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#14171A" letter-spacing="0.5">01 // EDGE</text>
+    <!-- Shield/node glyph -->
+    <circle cx="20" cy="40" r="3" fill="none" stroke="#25548A" stroke-width="1" />
+    <circle cx="38" cy="34" r="2.5" fill="none" stroke="#25548A" stroke-width="1" />
+    <circle cx="38" cy="48" r="2.5" fill="none" stroke="#25548A" stroke-width="1" />
+    <line x1="23" y1="39" x2="35.5" y2="35" stroke="#25548A" stroke-width="1" />
+    <line x1="23" y1="41" x2="35.5" y2="47" stroke="#25548A" stroke-width="1" />
+    <text x="8" y="61" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#14171A">Network Edge</text>
+    <text x="8" y="71" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8" fill="#525860">TLS 1.3 / Nginx</text>
+  </g>
+
+  <!-- Node 2: API / Web Services -->
+  <g transform="translate(160, 74)">
+    <rect x="0" y="0" width="116" height="92" fill="#FFFFFF" stroke="#14171A" stroke-width="1.2" />
+    <rect x="0" y="0" width="116" height="18" fill="#DCE7F3" stroke="#14171A" stroke-width="1" />
+    <text x="8" y="12.5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#1E4D7B" letter-spacing="0.5">02 // CORE</text>
+    <!-- Rack unit bars -->
+    <rect x="10" y="26" width="96" height="12" fill="#F4F5F3" stroke="#525860" stroke-width="1" />
+    <circle cx="98" cy="32" r="2" fill="#22A06B" />
+    <line x1="16" y1="32" x2="46" y2="32" stroke="#525860" stroke-width="1" />
+    <rect x="10" y="42" width="96" height="12" fill="#F4F5F3" stroke="#525860" stroke-width="1" />
+    <circle cx="98" cy="48" r="2" fill="#22A06B" />
+    <line x1="16" y1="48" x2="54" y2="48" stroke="#525860" stroke-width="1" />
+    <text x="10" y="71" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#14171A">API / Web Svcs</text>
+    <text x="10" y="83" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8" fill="#525860">Go • Static Hugo</text>
+  </g>
+
+  <!-- Node 3: Storage -->
+  <g transform="translate(316, 26)">
+    <rect x="0" y="0" width="106" height="84" fill="#F4F5F3" stroke="#14171A" stroke-width="1" />
+    <rect x="0" y="0" width="106" height="18" fill="#EAECE9" stroke="#14171A" stroke-width="1" />
+    <text x="8" y="12.5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#14171A" letter-spacing="0.5">03 // DATA</text>
+    <!-- Cylinder glyph -->
+    <ellipse cx="26" cy="32" rx="12" ry="4" fill="#FFFFFF" stroke="#25548A" stroke-width="1" />
+    <path d="M14 32 L14 48 A12 4 0 0 0 38 48 L38 32" fill="#FFFFFF" stroke="#25548A" stroke-width="1" />
+    <path d="M14 40 A12 4 0 0 0 38 40" fill="none" stroke="#25548A" stroke-width="1" />
+    <text x="8" y="65" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#14171A">Storage</text>
+    <text x="8" y="76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8" fill="#525860">PostgreSQL/SQLite</text>
+  </g>
+
+  <!-- Node 4: Identity -->
+  <g transform="translate(316, 130)">
+    <rect x="0" y="0" width="106" height="84" fill="#F4F5F3" stroke="#14171A" stroke-width="1" />
+    <rect x="0" y="0" width="106" height="18" fill="#EAECE9" stroke="#14171A" stroke-width="1" />
+    <text x="8" y="12.5" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#14171A" letter-spacing="0.5">04 // AUTH</text>
+    <!-- Key / lock glyph -->
+    <rect x="16" y="36" width="18" height="14" fill="#FFFFFF" stroke="#25548A" stroke-width="1" />
+    <path d="M20 36 V31 A5 5 0 0 1 30 31 V36" fill="none" stroke="#25548A" stroke-width="1" />
+    <circle cx="25" cy="43" r="1.5" fill="#25548A" />
+    <text x="8" y="65" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9" font-weight="600" fill="#14171A">Identity</text>
+    <text x="8" y="76" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8" fill="#525860">Passkeys / PGP</text>
+  </g>
+</svg>

@@ -4,7 +4,7 @@
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ i18n "not_found_title" }} — {{ site.Params.author }}{{ end }}</title>
 <meta name="description" content="{{ $desc }}">
 <meta name="author" content="{{ site.Params.author }}">
-<meta name="theme-color" content="#05070b">
+<meta name="theme-color" content="#F4F5F3">
 <link rel="canonical" href="{{ .Permalink }}">
 {{- range site.Home.AllTranslations }}
 <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
@@ -30,5 +30,5 @@
 
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
-{{- $css := resources.Get "css/main.css" | minify | fingerprint "sha256" }}
+{{- $css := resources.Get "css/spec.css" | minify | fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

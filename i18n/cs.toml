@@ -185,6 +185,100 @@ other = "Nahoru"
 [lang_switch_label]
 other = "Přepnout jazyk"
 
+# Precision Engineering Spec Sheet UI strings
+[spec_telemetry_label]
+other = "Systémová telemetrie"
+[spec_system]
+other = "SYSTEM: ONDRALINEK.CZ // STATUS: OPERATIONAL // COFFEE: NOMINAL"
+[spec_tz_build]
+other = "TZ: CET // BUILD: STATIC-SPEC"
+[spec_rev_sec]
+other = "REV: %s // SEC: TLS 1.3"
+
+[spec_brand_sub]
+other = "INŽENÝRSTVÍ A INFRASTRUKTURA"
+[spec_nav_index]
+other = "[01 // INDEX]"
+[spec_nav_projects]
+other = "[02 // PROJEKTY]"
+[spec_nav_infra]
+other = "[03 // INFRASTRUKTURA]"
+[spec_nav_dossier]
+other = "[04 // DOSSIER]"
+
+[spec_hero_h1]
+other = "Backend & Security Engineering — Navrženo pro dlouhověkost, ne pro módní vlny."
+[spec_hero_summary]
+other = "Přes 30 let praxe s produkčními systémy se zaměřením na spolehlivé backendy v Go, architekturu schémat v PostgreSQL a aplikovanou kryptografii. Navrhováno, provozováno a udržováno na odolné vlastní Linux infrastruktuře bez zbytečných závislostí."
+[spec_topo_header]
+other = "SYS.01 // TOPOLOGIE SYSTÉMU A NASAZENÍ KOMPONENT"
+[spec_topo_aria]
+other = "Schéma topologie systému: síťový okraj TLS 1.3 napojený na Go API a webové služby, úložiště PostgreSQL a SQLite a identitu Passkeys / PGP."
+[spec_topo_caption]
+other = "ARCH: LINUX / ARM64 • GO • POSTGRESQL • TLS 1.3"
+
+[spec_cmd_label]
+other = "Interaktivní příkazová řádka"
+[spec_cmd_input_aria]
+other = "Příkazový řádek"
+[spec_cmd_placeholder]
+other = "help  [Stiskněte / pro dotaz, nebo vyberte službu níže]"
+[spec_cmd_output_header]
+other = "VÝSTUP // [ESC nebo 'clear' pro skrytí]"
+[spec_cmd_close]
+other = "SKRÝT"
+[spec_cmd_noscript]
+other = "Interaktivní příkazová řádka vyžaduje JavaScript. Všechny služby a specifikace níže zůstávají plně dostupné."
+
+[spec_dir_header]
+other = "ADRESÁŘ // REGISTROVANÉ SLUŽBY A WEBY"
+[spec_col_ref]
+other = "REF"
+[spec_col_domain]
+other = "ZDROJ / DOMÉNA"
+[spec_col_status]
+other = "STAV"
+[spec_col_stack]
+other = "TECHNOLOGIE / ŠTÍTKY"
+[spec_col_desc]
+other = "POPIS"
+[spec_col_link]
+other = "ODKAZ"
+[spec_status_active]
+other = "[ AKTIVNÍ ]"
+[spec_status_operational]
+other = "[ V PROVOZU ]"
+[spec_status_archival]
+other = "[ ARCHIV ]"
+[spec_status_available]
+other = "[ DOSTUPNÝ ]"
+[spec_action_site]
+other = "[ OTEVŘÍT WEB ↗ ]"
+[spec_action_dossier]
+other = "[ ZOBRAZIT DOSSIER ↗ ]"
+
+[spec_infra_header]
+other = "SPECIFIKACE INFRASTRUKTURY A SOULAD"
+[spec_infra_01_title]
+other = "01 // HOSTING A PLATFORMA"
+[spec_infra_01_body]
+other = "Dedikovaný ARM64 VPS / Hetzner Cloud / Debian Linux / Kontejnery a Bare Metal"
+[spec_infra_02_title]
+other = "02 // KRYPTOGRAFIE A BEZPEČNOST"
+[spec_infra_02_body]
+other = "TLS 1.3 / Hybridní post-kvantová výměna klíčů / Ed25519 / Passkey autentizace"
+[spec_infra_03_title]
+other = "03 // INŽENÝRSKÝ PŘÍSTUP"
+[spec_infra_03_body]
+other = "Nulový externí balast, samostatné nativní utility, deterministická architektura"
+[spec_infra_04_title]
+other = "04 // IDENTITA A PŘÍSTUP"
+
+[spec_footer_left]
+other = "ONDRALINEK.CZ — VŠECHNA PRÁVA VYHRAZENA © %s–%s // ZALOŽENO V ČESKÉ REPUBLICE"
+[spec_footer_right]
+other = "VALIDNÍ SÉMANTICKÉ HTML / CSS // BEZ SLEDOVÁNÍ"
+
 [count_apps]
 one = "aplikace"
 few = "aplikace"

@@ -1,0 +1,32 @@
+{{- $p := site.Data.position -}}
+{{- $lang := site.Language.Lang -}}
+{{- $place := "" -}}
+{{- with $p }}{{ with .location }}{{ $place = index . $lang }}{{ end }}{{ end -}}
+{{- $coords := "" -}}
+{{- with $p }}{{ with .coords }}{{ $coords = partial "position-coords.html" . }}{{ end }}{{ end -}}
+<header class="spec-header">
+  <div class="spec-wrap spec-header__inner">
+    <a class="spec-brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}">
+      <span class="spec-brand__title">ONDRALINEK.CZ <span class="spec-brand__sep">//</span> {{ i18n "spec_brand_sub" }}</span>
+      <span class="spec-brand__sub">
+        {{- if and $coords $place -}}
+          {{ $coords }} // {{ upper $place }}
+        {{- else if $place -}}
+          {{ upper $place }}
+        {{- else -}}
+          49°13'N, 15°52'E // CZECH REPUBLIC
+        {{- end -}}
+      </span>
+    </a>
+
+    <nav class="spec-nav" aria-label="{{ i18n "nav_label" }}">
+      <a class="spec-nav__link{{ if .IsHome }} spec-nav__link--active{{ end }}" href="{{ site.Home.RelPermalink }}#index"{{ if .IsHome }} aria-current="page"{{ end }}>{{ i18n "spec_nav_index" }}</a>
+      <a class="spec-nav__link" href="{{ site.Home.RelPermalink }}#projects">{{ i18n "spec_nav_projects" }}</a>
+      <a class="spec-nav__link" href="{{ site.Home.RelPermalink }}#infrastructure">{{ i18n "spec_nav_infra" }}</a>
+      <a class="spec-nav__link" href="{{ site.Params.cv }}">{{ i18n "spec_nav_dossier" }}</a>
+      {{- range .Translations }}
+      <a class="spec-nav__link spec-nav__lang" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" aria-label="{{ i18n "lang_switch_label" }}: {{ .Language.LanguageName }}">[{{ upper .Language.Lang }}]</a>
+      {{- end }}
+    </nav>
+  </div>
+</header>
