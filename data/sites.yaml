@@ -1,7 +1,7 @@
 # Single structured manifest of sites and services on ondralinek.cz.
 # Both the HTML Directory table and the inline command bar read from this file.
 #
-# status: active | operational | archival | available
+# status: active | operational | dev | archival | available
 # action: site | dossier
 
 - ref: "01"
@@ -21,14 +21,26 @@
   domain: kcna.ondralinek.cz
   url: https://kcna.ondralinek.cz/
   name: Novinky z KLDR
-  status: archival
+  status: active
   action: site
   tech: [Hugo, Primary Sources, Archive]
   desc:
-    en: "Long-term archive of 1,040 KCNA news items migrated to static Hugo with preserved URLs and locally mirrored media."
-    cs: "Dlouhodobý archiv 1 040 zpráv agentury KCNA převedený do statického Huga se zachovanými URL a lokálně zrcadlenými médii."
+    en: "Independent archive and research site of 1,040 KCNA news items on static Hugo with preserved URLs and locally mirrored media."
+    cs: "Nezávislý archiv a výzkumný web 1 040 zpráv agentury KCNA na statickém Hugu se zachovanými URL a lokálně zrcadlenými médii."
 
 - ref: "03"
+  slug: dp
+  domain: dp.ondralinek.cz
+  url: https://dp.ondralinek.cz/
+  name: DropPulse
+  status: dev
+  action: site
+  tech: [Go, OAuth2, Monitoring]
+  desc:
+    en: "Automated notification engine and monitoring system for ticket releases and venue events — currently under development."
+    cs: "Automatizovaný notifikační a monitorovací systém pro uvolňování vstupenek a akcí — aktuálně ve vývoji."
+
+- ref: "04"
   slug: go
   domain: go.ondralinek.cz
   url: https://go.ondralinek.cz/
@@ -40,7 +52,7 @@
     en: "Czech engineering archive on Go internals, tooling, testing, and the original root.cz series."
     cs: "Český technický archiv o vnitřnostech jazyka Go, nástrojích, testování a původním seriálu pro root.cz."
 
-- ref: "04"
+- ref: "05"
   slug: vdv
   domain: vdv.ondralinek.cz
   url: https://vdv.ondralinek.cz/
@@ -52,7 +64,7 @@
     en: "Product specification and live transit map site for VDV Live (Vysočina Region buses & trains on iOS/watchOS)."
     cs: "Produktový web pro VDV Live — živá mapa autobusů a vlaků na Vysočině pro iOS a watchOS."
 
-- ref: "05"
+- ref: "06"
   slug: stats
   domain: stats-workout.ondralinek.cz
   url: https://stats-workout.ondralinek.cz/
@@ -64,7 +76,7 @@
     en: "Product site for StatsWorkout — on-device Apple Health activity and workout analytics with zero telemetry."
     cs: "Produktový web pro StatsWorkout — lokální analytika aktivity a tréninků z Apple Health bez telemetrie."
 
-- ref: "06"
+- ref: "07"
   slug: stitch
   domain: stitsch.ondralinek.cz
   url: https://stitsch.ondralinek.cz/
@@ -76,7 +88,7 @@
     en: "Product site and documentation for Stitch, an open-source macOS/iOS screenshot annotation utility."
     cs: "Produktový web a dokumentace pro Stitch, open-source nástroj pro anotaci screenshotů na macOS a iOS."
 
-- ref: "07"
+- ref: "08"
   slug: cv
   domain: me.ondralinek.cz
   url: https://me.ondralinek.cz/
@@ -85,5 +97,5 @@
   action: dossier
   tech: [Go, PostgreSQL, Security]
   desc:
-    en: "Engineering dossier: 30+ years of production systems, backend architecture, security engineering, and consulting engagements."
-    cs: "Inženýrské dossier: 30+ let produkčních systémů, backendová architektura, bezpečnostní inženýrství a konzultace."
+    en: "Engineering CV & dossier: 30+ years of production systems, backend architecture, security engineering, and consulting engagements."
+    cs: "Inženýrské CV a dossier: 30+ let produkčních systémů, backendová architektura, bezpečnostní inženýrství a konzultace."

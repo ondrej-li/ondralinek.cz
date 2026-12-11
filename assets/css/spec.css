@@ -22,6 +22,8 @@
   --pill-archival-bg: #E4E6E8;
   --pill-avail-fg: #1D5C3A;
   --pill-avail-bg: #DCF0E4;
+  --pill-dev-fg: #7A4B00;
+  --pill-dev-bg: #F3E8D2;
 
   /* Scoped dark command output surface (drawer only) */
   --term-bg: #16181A;
@@ -682,6 +684,11 @@ input:focus-visible {
 .spec-pill--available {
   color: var(--pill-avail-fg);
   background: var(--pill-avail-bg);
+}
+
+.spec-pill--dev {
+  color: var(--pill-dev-fg);
+  background: var(--pill-dev-bg);
 }
 
 /* --------------------------------------------------------------------------

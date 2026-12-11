@@ -204,7 +204,7 @@ other = "[02 // PROJEKTY]"
 [spec_nav_infra]
 other = "[03 // INFRASTRUKTURA]"
 [spec_nav_dossier]
-other = "[04 // DOSSIER]"
+other = "[04 // CV / DOSSIER]"
 
 [spec_hero_h1]
 other = "Backend & Security Engineering — Navrženo pro dlouhověkost, ne pro módní vlny."
@@ -250,12 +250,14 @@ other = "[ AKTIVNÍ ]"
 other = "[ V PROVOZU ]"
 [spec_status_archival]
 other = "[ ARCHIV ]"
+[spec_status_dev]
+other = "[ VE VÝVOJI ]"
 [spec_status_available]
 other = "[ DOSTUPNÝ ]"
 [spec_action_site]
 other = "[ OTEVŘÍT WEB ↗ ]"
 [spec_action_dossier]
-other = "[ ZOBRAZIT DOSSIER ↗ ]"
+other = "[ ZOBRAZIT CV / DOSSIER ↗ ]"
 
 [spec_infra_header]
 other = "SPECIFIKACE INFRASTRUKTURY A SOULAD"

@@ -204,7 +204,7 @@ other = "[02 // PROJECTS]"
 [spec_nav_infra]
 other = "[03 // INFRASTRUCTURE]"
 [spec_nav_dossier]
-other = "[04 // DOSSIER]"
+other = "[04 // CV / DOSSIER]"
 
 [spec_hero_h1]
 other = "Backend & Security Engineering — Built for longevity, not hype cycles."
@@ -250,12 +250,14 @@ other = "[ ACTIVE ]"
 other = "[ OPERATIONAL ]"
 [spec_status_archival]
 other = "[ ARCHIVAL ]"
+[spec_status_dev]
+other = "[ IN DEVELOPMENT ]"
 [spec_status_available]
 other = "[ AVAILABLE ]"
 [spec_action_site]
 other = "[ VISIT SITE ↗ ]"
 [spec_action_dossier]
-other = "[ VIEW DOSSIER ↗ ]"
+other = "[ VIEW CV / DOSSIER ↗ ]"
 
 [spec_infra_header]
 other = "INFRASTRUCTURE SPECIFICATIONS & COMPLIANCE"

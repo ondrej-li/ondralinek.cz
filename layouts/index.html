@@ -1,6 +1,7 @@
 {{ define "main" }}
 {{- $lang := site.Language.Lang -}}
 {{- $sites := site.Data.sites -}}
+{{- $apps := site.Data.apps -}}
 {{- $pos := site.Data.position -}}
 {{- $posLoc := "" -}}
 {{- $posCoords := "" -}}
@@ -22,6 +23,19 @@
     "desc" (index .desc $lang)
   ) -}}
 {{- end -}}
+{{- $manifestApps := slice -}}
+{{- range $apps -}}
+  {{- $appUrl := .site | default .store -}}
+  {{- if and (not $appUrl) .repo }}{{- $appUrl = printf "https://github.com/%s" .repo -}}{{- end -}}
+  {{- $manifestApps = $manifestApps | append (dict
+    "id" .id
+    "name" .name
+    "status" .status
+    "platforms" .platforms
+    "url" $appUrl
+    "tagline" (index .tagline $lang)
+  ) -}}
+{{- end -}}
 {{- $manifest := dict
   "rev" (site.Params.rev | default (now.Format "2006.01"))
   "fullName" (site.Params.fullName | default site.Params.author)
@@ -33,6 +47,7 @@
   "statusEndpoint" (site.Params.statusEndpoint | default "")
   "position" (dict "location" $posLoc "coords" $posCoords)
   "sites" $manifestSites
+  "apps" $manifestApps
 -}}
 
 <div class="spec-wrap spec-sheet" id="index">
