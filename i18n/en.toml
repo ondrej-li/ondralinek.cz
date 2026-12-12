@@ -213,9 +213,9 @@ other = "Over 30 years of production systems engineering focused on high-integri
 [spec_topo_header]
 other = "SYS.01 // SYSTEM TOPOLOGY & COMPONENT DEPLOYMENT"
 [spec_topo_aria]
-other = "System topology schematic: Network Edge TLS 1.3 connected to Go API and Web Services, backed by PostgreSQL and SQLite storage and Passkeys / PGP identity."
+other = "System topology schematic: Web, Native, and CLI clients connected through Nginx Gateway to Go API, Workers, and Static Web core services, backed by PostgreSQL/SQLite storage, Passkeys/OAuth2/PGP identity, and SMS/Email/Messaging integrations."
 [spec_topo_caption]
-other = "ARCH: LINUX / ARM64 • GO • POSTGRESQL • TLS 1.3"
+other = "ARCH: LINUX / ARM64 • GO • POSTGRESQL • SQLITE"
 
 [spec_cmd_label]
 other = "Interactive command bar"

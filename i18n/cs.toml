@@ -213,9 +213,9 @@ other = "Přes 30 let praxe s produkčními systémy se zaměřením na spolehli
 [spec_topo_header]
 other = "SYS.01 // TOPOLOGIE SYSTÉMU A NASAZENÍ KOMPONENT"
 [spec_topo_aria]
-other = "Schéma topologie systému: síťový okraj TLS 1.3 napojený na Go API a webové služby, úložiště PostgreSQL a SQLite a identitu Passkeys / PGP."
+other = "Schéma topologie systému: weboví, nativní a CLI klienti napojení přes Nginx bránu na jádro Go API, workerů a statického webu, s úložištěm PostgreSQL/SQLite, identitou Passkeys/OAuth2/PGP a integracemi SMS, e-mail a messaging."
 [spec_topo_caption]
-other = "ARCH: LINUX / ARM64 • GO • POSTGRESQL • TLS 1.3"
+other = "ARCH: LINUX / ARM64 • GO • POSTGRESQL • SQLITE"
 
 [spec_cmd_label]
 other = "Interaktivní příkazová řádka"
